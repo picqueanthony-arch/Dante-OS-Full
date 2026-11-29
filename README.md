@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://picqueanthony-arch.github.io">Site</a> · 💬 <a href="https://discord.gg/XcstyCwGuP">Discord</a> · 🟠 <a href="https://www.reddit.com/r/Dantes_OS/">r/Dantes_OS</a> · 📦 <a href="https://apkpure.com/p/com.dante">APKPure</a>
+  🌐 <a href="https://danteos.fr">danteos.fr</a> · 💬 <a href="https://discord.gg/XcstyCwGuP">Discord</a> · 🟠 <a href="https://www.reddit.com/r/Dantes_OS/">r/Dantes_OS</a> · 📦 <a href="https://apkpure.com/p/com.dante">APKPure</a>
 </p>
 
 ## Français
@@ -73,7 +73,7 @@ Les outils de sécurité de Dante Core (scan réseau, audit…) ne s'utilisent q
 
 ### Confidentialité
 
-Aucun traqueur, aucune statistique, aucune publicité. Tout est expliqué ici : **[politique de confidentialité](https://picqueanthony-arch.github.io/dante-os-confidentialite/full.html)**.
+Aucun traqueur, aucune statistique, aucune publicité. Tout est expliqué ici : **[politique de confidentialité](https://danteos.fr/dante-os-confidentialite/full.html)**.
 
 Le code source de Dante OS n'est pas public : ce dépôt contient seulement l'appli, ses captures et cette page.
 Dante OS a été imaginé et dirigé par Dante, et codé avec Claude (Anthropic).
@@ -143,7 +143,7 @@ Dante Core's security tools (network scan, audit…) are only for **your** devic
 
 ### Privacy
 
-No tracker, no statistics, no ads. Everything is explained here: **[privacy policy](https://picqueanthony-arch.github.io/dante-os-confidentialite/full.html)**.
+No tracker, no statistics, no ads. Everything is explained here: **[privacy policy](https://danteos.fr/dante-os-confidentialite/full.html)**.
 
 Dante OS source code is not public: this repository only holds the app, its screenshots and this page.
 Dante OS was imagined and directed by Dante, and coded with Claude (Anthropic).
