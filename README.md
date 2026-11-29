@@ -65,7 +65,7 @@ Android 10 ou plus récent, téléphone ARM 64 bits. Testé sur OnePlus 13 (Andr
 ### Les compagnons de l'univers
 
 - **Dante Tube** : des vidéos sans pub, avec gestes, vrai plein écran et thèmes Dante. **Dante-Tube-1.0.15.apk** est dans [Releases](../../releases). Il marche seul ; son bouton Télécharger a besoin de Dante OS et du module **Dante DL** (Magisk, rooté seulement), lui aussi dans Releases.
-- **Dante Web** : le navigateur privé de l'univers (moteur Firefox, uBlock Origin intégré, pas de Google, coffre à mots de passe). Bientôt sur APKPure.
+- **Dante Web** : le navigateur privé de l'univers (moteur Firefox, uBlock Origin intégré, pas de Google, coffre à mots de passe). **Dante-Web-1.2.2.apk** est dans [Releases](../../releases). Il marche seul sur n'importe quel Android 10+ ; avec Dante OS, il devient un module Dante.
 
 ### Bon usage
 
@@ -135,7 +135,7 @@ Android 10 or newer, 64-bit ARM phone. Tested on OnePlus 13 (Android 16), Pixel 
 ### Companions of the universe
 
 - **Dante Tube**: videos without ads, with gestures, true fullscreen and Dante themes. **Dante-Tube-1.0.15.apk** is in [Releases](../../releases). It works on its own; its download button needs Dante OS and the **Dante DL** module (Magisk, rooted only), also in Releases.
-- **Dante Web**: the private browser of the universe (Firefox engine, uBlock Origin built in, no Google, password vault). Coming soon on APKPure.
+- **Dante Web**: the private browser of the universe (Firefox engine, uBlock Origin built in, no Google, password vault). **Dante-Web-1.2.2.apk** is in [Releases](../../releases). It works on its own on any Android 10+; with Dante OS, it becomes a Dante module.
 
 ### Fair use
 
