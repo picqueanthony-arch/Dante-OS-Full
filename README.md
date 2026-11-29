@@ -77,7 +77,7 @@ Aucun traqueur, aucune statistique, aucune publicité. Tout est expliqué ici : 
 
 Le code source de Dante OS n'est pas public : ce dépôt contient seulement l'appli, ses captures et cette page.
 Dante OS a été imaginé et dirigé par Dante, et codé avec Claude (Anthropic).
-Contact : [danteantpi@proton.me](mailto:danteantpi@proton.me) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
+Contact : [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
 
 ---
 
@@ -147,4 +147,4 @@ No tracker, no statistics, no ads. Everything is explained here: **[privacy poli
 
 Dante OS source code is not public: this repository only holds the app, its screenshots and this page.
 Dante OS was imagined and directed by Dante, and coded with Claude (Anthropic).
-Contact: [danteantpi@proton.me](mailto:danteantpi@proton.me) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
+Contact: [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)

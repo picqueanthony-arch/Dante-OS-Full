@@ -36,7 +36,7 @@ Seulement ce que tu utilises ou configures toi-même :
 - **Clé Dante Pro** : à l'activation, la clé et une **empreinte du téléphone** (jamais son identifiant Android) partent une fois au serveur Dante Pro (Supabase, en Europe), pour qu'une clé serve sur 3 téléphones au plus. Ensuite elle se vérifie **sans Internet**.
 - **Dante Core** (root) : à ta demande, l'image Debian officielle (images.linuxcontainers.org, empreinte vérifiée), Kali (kali.download), VS Code (GitHub) et les paquets des dépôts officiels. Claude n'est utilisé qu'avec **ta propre clé** Anthropic, si tu la choisis.
 
-Le détail complet est dans la [politique de confidentialité](https://picqueanthony-arch.github.io/dante-os-confidentialite/full.html).
+Le détail complet est dans la [politique de confidentialité](https://danteos.fr/dante-os-confidentialite/full.html).
 
 ### Vérifie toi-même
 
@@ -58,7 +58,7 @@ Le détail complet est dans la [politique de confidentialité](https://picqueant
 
 ### Une question ?
 
-Viens la poser sur [Discord](https://discord.gg/XcstyCwGuP), ou écris à danteantpi@proton.me.
+Viens la poser sur [Discord](https://discord.gg/XcstyCwGuP), ou écris à dante@danteos.fr.
 
 ---
 
@@ -96,7 +96,7 @@ Only what you use or set up yourself:
 - **Dante Pro key**: on activation, the key and a **fingerprint of the phone** (never its Android ID) are sent once to the Dante Pro server (Supabase, in Europe), so a key works on 3 phones at most. After that it is checked **offline**.
 - **Dante Core** (root): on request, the official Debian image (images.linuxcontainers.org, checksum verified), Kali (kali.download), VS Code (GitHub) and packages from the official repositories. Claude is only used with **your own** Anthropic key, if you choose it.
 
-Full details are in the [privacy policy](https://picqueanthony-arch.github.io/dante-os-confidentialite/full.html).
+Full details are in the [privacy policy](https://danteos.fr/dante-os-confidentialite/full.html).
 
 ### Check for yourself
 
@@ -118,4 +118,4 @@ Full details are in the [privacy policy](https://picqueanthony-arch.github.io/da
 
 ### A question?
 
-Ask it on [Discord](https://discord.gg/XcstyCwGuP), or write to danteantpi@proton.me.
+Ask it on [Discord](https://discord.gg/XcstyCwGuP), or write to dante@danteos.fr.
