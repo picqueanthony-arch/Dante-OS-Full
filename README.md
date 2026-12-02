@@ -52,7 +52,7 @@ Dans Dante OS : **Dante Pro ▸ Payer avec PayPal** (écris ton adresse email da
 
 ### Installer
 
-1. Télécharge **Dante-OS-5.3.0-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
+1. Télécharge **Dante-OS-5.3.1-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
 2. Ouvre l'APK et autorise l'installation depuis cette source.
 3. Pour Dante Core, Genesis et les modules root : un téléphone rooté (Magisk ou KernelSU). Sans root, tout le reste marche.
 
@@ -122,7 +122,7 @@ In Dante OS: **Dante Pro ▸ Pay with PayPal** (write your email address in the 
 
 ### Install
 
-1. Download **Dante-OS-5.3.0-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
+1. Download **Dante-OS-5.3.1-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
 2. Open the APK and allow installs from this source.
 3. For Dante Core, Genesis and the root modules: a rooted phone (Magisk or KernelSU). Without root, everything else works.
 
