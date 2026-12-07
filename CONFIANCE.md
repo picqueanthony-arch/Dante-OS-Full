@@ -8,7 +8,7 @@ Dante OS n'est pas open source. Voici pourquoi, ce que l'appli ne fait pas, et c
 
 ### Pourquoi le code n'est pas publié
 
-- Dante OS est le travail d'**une seule personne**, depuis un an. C'est **Dante Pro** (5,99 €, une seule fois) qui le fait vivre.
+- Dante OS est le travail d'**une seule personne**, depuis un an. C'est **Dante Pro** (9,99 €, une seule fois) qui le fait vivre.
 - Publier le code permettrait à n'importe qui de **republier des copies modifiées** sous un autre nom (avec de la pub, ou pire), et plus personne ne saurait laquelle est la vraie.
 - L'appli touche au système quand tu actives le root : je préfère garder la main sur ce qui est distribué. Le Guide de l'appli le dit aussi, dans « Transparence totale ».
 
@@ -68,7 +68,7 @@ Dante OS is not open source. Here is why, what the app does not do, and how to *
 
 ### Why the code is not published
 
-- Dante OS is the work of **one person**, over the past year. **Dante Pro** (€5.99, one-time) keeps it alive.
+- Dante OS is the work of **one person**, over the past year. **Dante Pro** (€9.99, one-time) keeps it alive.
 - Publishing the code would let anyone **re-publish modified copies** under another name (with ads, or worse), and nobody could tell which one is real.
 - The app touches the system when you enable root: I prefer to stay in control of what gets distributed. The in-app Guide says so too, in "Total transparency".
 
