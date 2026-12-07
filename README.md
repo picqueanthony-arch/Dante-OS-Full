@@ -46,13 +46,13 @@ Sur un téléphone rooté, l'univers s'ouvre encore plus grand avec **Dante Core
 ### Gratuit, et Dante Pro
 
 L'univers est gratuit, pour toujours : bureau, dock et ses effets, widgets, dossiers, icônes. Tous les modules s'ouvrent et se voient.
-**Dante Pro** (5,99 €, une seule fois) débloque les usages avancés : Dante Core, Dante IA, Dante Engine, Dante FX, sources illimitées, serveurs SMB/FTP/SFTP…
+**Dante Pro** (9,99 €, une seule fois) débloque les usages avancés : Dante Core, Dante IA, Dante Engine, Dante FX, sources illimitées, serveurs SMB/FTP/SFTP…
 
 Dans Dante OS : **Dante Pro ▸ Payer avec PayPal** (écris ton adresse email dans le message), tu reçois ta clé par email, tu la colles dans Dante. Il faut Internet une fois pour l'activer ; ensuite elle marche pour toujours, même sans connexion, sur 3 téléphones.
 
 ### Installer
 
-1. Télécharge **Dante-OS-5.3.2-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
+1. Télécharge **Dante-OS-6.0.0-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
 2. Ouvre l'APK et autorise l'installation depuis cette source.
 3. Pour Dante Core, Genesis et les modules root : un téléphone rooté (Magisk ou KernelSU). Sans root, tout le reste marche.
 
@@ -64,7 +64,7 @@ Android 10 ou plus récent, téléphone ARM 64 bits. Testé sur OnePlus 13 (Andr
 
 ### Les compagnons de l'univers
 
-- **Dante Tube** : des vidéos sans pub, avec gestes, vrai plein écran et thèmes Dante. **Dante-Tube-1.0.15.apk** est dans [Releases](../../releases). Il marche seul ; son bouton Télécharger a besoin de Dante OS et du module **Dante DL** (Magisk, rooté seulement), lui aussi dans Releases.
+- **Dante Tube** : des vidéos sans pub, avec gestes, vrai plein écran et thèmes Dante. **Depuis Dante OS 6, il est dans Dante OS** : rien à installer à part. Son bouton Télécharger a besoin du module **Dante DL** (Magisk, rooté seulement), dans [Releases](../../releases).
 - **Dante Web** : le navigateur privé de l'univers (moteur Firefox, uBlock Origin intégré, pas de Google, coffre à mots de passe). **Dante-Web-1.2.2.apk** est dans [Releases](../../releases). Il marche seul sur n'importe quel Android 10+ ; avec Dante OS, il devient un module Dante.
 
 ### Bon usage
@@ -116,13 +116,13 @@ On a rooted phone, the universe opens even wider with **Dante Core**: a real Lin
 ### Free, and Dante Pro
 
 The universe is free, for good: desktop, dock and its effects, widgets, folders, icons. Every module opens and can be explored.
-**Dante Pro** (€5.99, once) unlocks the advanced use: Dante Core, Dante AI, Dante Engine, Dante FX, unlimited sources, SMB/FTP/SFTP servers…
+**Dante Pro** (€9.99, once) unlocks the advanced use: Dante Core, Dante AI, Dante Engine, Dante FX, unlimited sources, SMB/FTP/SFTP servers…
 
 In Dante OS: **Dante Pro ▸ Pay with PayPal** (write your email address in the message), you receive your key by email, you paste it in Dante. It needs the Internet once to activate; after that it works for good, even offline, on 3 phones.
 
 ### Install
 
-1. Download **Dante-OS-5.3.2-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
+1. Download **Dante-OS-6.0.0-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
 2. Open the APK and allow installs from this source.
 3. For Dante Core, Genesis and the root modules: a rooted phone (Magisk or KernelSU). Without root, everything else works.
 
@@ -134,7 +134,7 @@ Android 10 or newer, 64-bit ARM phone. Tested on OnePlus 13 (Android 16), Pixel 
 
 ### Companions of the universe
 
-- **Dante Tube**: videos without ads, with gestures, true fullscreen and Dante themes. **Dante-Tube-1.0.15.apk** is in [Releases](../../releases). It works on its own; its download button needs Dante OS and the **Dante DL** module (Magisk, rooted only), also in Releases.
+- **Dante Tube**: videos without ads, with gestures, true fullscreen and Dante themes. **Since Dante OS 6, it lives inside Dante OS**: nothing separate to install. Its download button needs the **Dante DL** module (Magisk, rooted only), in [Releases](../../releases).
 - **Dante Web**: the private browser of the universe (Firefox engine, uBlock Origin built in, no Google, password vault). **Dante-Web-1.2.2.apk** is in [Releases](../../releases). It works on its own on any Android 10+; with Dante OS, it becomes a Dante module.
 
 ### Fair use
