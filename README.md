@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://danteos.fr">danteos.fr</a> · 💬 <a href="https://discord.gg/XcstyCwGuP">Discord</a> · 🟠 <a href="https://www.reddit.com/r/Dantes_OS/">r/Dantes_OS</a> · 📦 <a href="https://apkpure.com/p/com.dante">APKPure</a>
+  🌐 <a href="https://danteos.fr">danteos.fr</a> · 💬 <a href="https://discord.gg/XcstyCwGuP">Discord</a> · 📦 <a href="https://apkpure.com/p/com.dante">APKPure</a>
 </p>
 
 ## Français
@@ -83,7 +83,7 @@ Aucun traqueur, aucune statistique, aucune publicité. Tout est expliqué ici : 
 
 Le code source de Dante OS n'est pas public : ce dépôt contient seulement l'appli, ses captures et cette page.
 Dante OS a été imaginé et créé par Dante, qui teste chaque version sur son propre téléphone.
-Contact : [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
+Contact : [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP)
 
 ---
 
@@ -97,7 +97,7 @@ On a rooted phone, the universe opens even wider with **Dante Core**: a real Lin
 
 ✨ **Genesis**: say what you want, your phone creates it. A galaxy you spin with your finger, a video → MP3 converter, a timer… Genesis writes the request, the AI of your choice writes the mini-app, Dante runs it, and you pin it to your desktop.
 
-💬 The [Discord](https://discord.gg/XcstyCwGuP) is French-speaking: click « J'ai un téléphone rooté » (I have a rooted phone) to open the Root & Dante Core channels. [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/) welcomes posts in English.
+💬 The [Discord](https://discord.gg/XcstyCwGuP) is French-speaking: click « J'ai un téléphone rooté » (I have a rooted phone) to open the Root & Dante Core channels.
 
 🔒 **Not open source?** Here is [why you can trust Dante OS](CONFIANCE.md#english): what it does not do, what goes to the Internet, and how to check it all yourself.
 
@@ -159,4 +159,4 @@ No tracker, no statistics, no ads. Everything is explained here: **[privacy poli
 
 Dante OS source code is not public: this repository only holds the app, its screenshots and this page.
 Dante OS was imagined and created by Dante, who tests every version on his own phone.
-Contact: [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
+Contact: [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP)
