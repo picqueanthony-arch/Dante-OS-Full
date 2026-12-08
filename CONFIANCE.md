@@ -17,7 +17,7 @@ Dante OS n'est pas open source. Voici pourquoi, ce que l'appli ne fait pas, et c
 - **Pas de publicité**, **pas d'outil de statistiques**, **pas de rapport de plantage**.
 - **Pas de compte obligatoire.**
 - Il ne demande **ni la localisation, ni les SMS, ni le journal d'appels**.
-- L'**Anti-arnaque** lit le texte des messages qui arrivent par l'accès aux notifications, que tu donnes toi-même : tout se passe sur le téléphone, un message normal est oublié tout de suite, seuls les messages repérés restent dans son journal (tu l'effaces quand tu veux).
+- L'**Anti-arnaque** lit le texte des messages qui arrivent par l'accès aux notifications, que tu donnes toi-même : tout se passe sur le téléphone, un message normal est oublié tout de suite, seuls les messages repérés restent dans son journal (tu l'effaces quand tu veux). Pour les appels, si tu l'actives comme filtre d'appels, Android lui montre seulement le numéro qui appelle, et seulement quand il n'est pas dans tes contacts : Dante répond « laisser sonner » ou « bloquer », sur le téléphone, sans rien envoyer.
 - **Aucune commande root sans ton accord.** Sans root, aucune n'est jamais lancée.
 - Il ne modifie **pas les partitions système**, ne remplace aucun fichier d'Android et n'installe rien dans le système.
 - La sauvegarde automatique d'Android est désactivée pour l'appli : tes réglages ne partent pas dans un cloud.
@@ -78,7 +78,7 @@ Dante OS is not open source. Here is why, what the app does not do, and how to *
 - **No ads**, **no analytics**, **no crash reports**.
 - **No account required.**
 - It does **not** ask for location, SMS or the call log.
-- The **Scam shield** reads incoming messages through notification access, which you grant yourself: everything happens on the phone, a normal message is forgotten right away, only the messages it caught stay in its log (you clear it whenever you want).
+- The **Scam shield** reads incoming messages through notification access, which you grant yourself: everything happens on the phone, a normal message is forgotten right away, only the messages it caught stay in its log (you clear it whenever you want). For calls, if you make it your call screening app, Android only shows it the calling number, and only when it isn't in your contacts: Dante answers "let it ring" or "block", on the phone, without sending anything.
 - **No root command without your consent.** Without root, none is ever run.
 - It does **not** modify system partitions, replaces no Android file and installs nothing into the system.
 - Android's automatic backup is disabled for the app: your settings don't go to a cloud.
