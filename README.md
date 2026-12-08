@@ -81,7 +81,7 @@ Beau ne veut pas dire magique : plus tu bloques (pare-feu, filtre DNS, Ménage, 
 Aucun traqueur, aucune statistique, aucune publicité. Tout est expliqué ici : **[politique de confidentialité](https://danteos.fr/dante-os-confidentialite/full.html)**.
 
 Le code source de Dante OS n'est pas public : ce dépôt contient seulement l'appli, ses captures et cette page.
-Dante OS a été imaginé et dirigé par Dante, et codé avec Claude (Anthropic).
+Dante OS a été imaginé et créé par Dante, qui teste chaque version sur son propre téléphone.
 Contact : [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
 
 ---
@@ -156,5 +156,5 @@ Beautiful doesn't mean magic: the more you block (firewall, DNS filter, Cleanup,
 No tracker, no statistics, no ads. Everything is explained here: **[privacy policy](https://danteos.fr/dante-os-confidentialite/full.html)**.
 
 Dante OS source code is not public: this repository only holds the app, its screenshots and this page.
-Dante OS was imagined and directed by Dante, and coded with Claude (Anthropic).
+Dante OS was imagined and created by Dante, who tests every version on his own phone.
 Contact: [dante@danteos.fr](mailto:dante@danteos.fr) · [Discord](https://discord.gg/XcstyCwGuP) · [r/Dantes_OS](https://www.reddit.com/r/Dantes_OS/)
