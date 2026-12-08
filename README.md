@@ -29,6 +29,7 @@ Sur un téléphone rooté, l'univers s'ouvre encore plus grand avec **Dante Core
 |---|---|---|
 | L'univers : bureau, dock, Ruche, effets, widgets | ✅ | ✅ |
 | La plupart des modules, Dante IA, Dante FX, Dante Engine | ✅ | ✅ |
+| Verrouiller et cacher tes applis (ton empreinte à l'ouverture) | ✅ | ✅ |
 | La Cage : Google enfermé à part, ton téléphone sans Google | ✅ | ✅ |
 | Fantôme : tes applis par le réseau Tor (Dante Pro) | — | ✅ |
 | Dante Core (Linux, outils, Kali, VS Code), Genesis | — | ✅ |
@@ -54,7 +55,7 @@ Dans Dante OS : **Dante Pro ▸ Payer avec PayPal** (écris ton adresse email da
 
 ### Installer
 
-1. Télécharge **Dante-OS-6.1.0-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
+1. Télécharge **Dante-OS-6.2.0-Full.apk** dans [Releases](../../releases) (ou sur [APKPure](https://apkpure.com/p/com.dante)).
 2. Ouvre l'APK et autorise l'installation depuis cette source.
 3. Pour Dante Core, Genesis et les modules root : un téléphone rooté (Magisk ou KernelSU). Sans root, tout le reste marche.
 
@@ -72,6 +73,8 @@ Android 10 ou plus récent, téléphone ARM 64 bits. Testé sur OnePlus 13 (Andr
 ### Bon usage
 
 Les outils de sécurité de Dante Core (scan réseau, audit…) ne s'utilisent que sur **tes** appareils et **tes** réseaux.
+
+Beau ne veut pas dire magique : plus tu bloques (pare-feu, filtre DNS, Ménage, Fantôme…), plus des applis peuvent arrêter de marcher. **Dante te prévient** quand un de ses modules empêche une appli de marcher, mais c'est toi qui décides.
 
 ### Confidentialité
 
@@ -101,6 +104,7 @@ On a rooted phone, the universe opens even wider with **Dante Core**: a real Lin
 |---|---|---|
 | The universe: desktop, dock, Hive, effects, widgets | ✅ | ✅ |
 | Most modules, Dante AI, Dante FX, Dante Engine | ✅ | ✅ |
+| Lock and hide your apps (your fingerprint when opening) | ✅ | ✅ |
 | The Cage: Google locked away, your phone Google-free | ✅ | ✅ |
 | Fantôme: your apps through the Tor network (Dante Pro) | — | ✅ |
 | Dante Core (Linux, tools, Kali, VS Code), Genesis | — | ✅ |
@@ -126,7 +130,7 @@ In Dante OS: **Dante Pro ▸ Pay with PayPal** (write your email address in the 
 
 ### Install
 
-1. Download **Dante-OS-6.1.0-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
+1. Download **Dante-OS-6.2.0-Full.apk** from [Releases](../../releases) (or from [APKPure](https://apkpure.com/p/com.dante)).
 2. Open the APK and allow installs from this source.
 3. For Dante Core, Genesis and the root modules: a rooted phone (Magisk or KernelSU). Without root, everything else works.
 
@@ -144,6 +148,8 @@ Android 10 or newer, 64-bit ARM phone. Tested on OnePlus 13 (Android 16), Pixel 
 ### Fair use
 
 Dante Core's security tools (network scan, audit…) are only for **your** devices and **your** networks.
+
+Beautiful doesn't mean magic: the more you block (firewall, DNS filter, Cleanup, Fantôme…), the more apps may stop working. **Dante gives you a heads-up** when one of its modules stops an app from working, but you're the one who decides.
 
 ### Privacy
 
