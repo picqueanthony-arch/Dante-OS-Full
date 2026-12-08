@@ -17,13 +17,14 @@ Dante OS n'est pas open source. Voici pourquoi, ce que l'appli ne fait pas, et c
 - **Pas de publicité**, **pas d'outil de statistiques**, **pas de rapport de plantage**.
 - **Pas de compte obligatoire.**
 - Il ne demande **ni la localisation, ni les SMS, ni le journal d'appels**.
+- L'**Anti-arnaque** lit le texte des messages qui arrivent par l'accès aux notifications, que tu donnes toi-même : tout se passe sur le téléphone, un message normal est oublié tout de suite, seuls les messages repérés restent dans son journal (tu l'effaces quand tu veux).
 - **Aucune commande root sans ton accord.** Sans root, aucune n'est jamais lancée.
 - Il ne modifie **pas les partitions système**, ne remplace aucun fichier d'Android et n'installe rien dans le système.
 - La sauvegarde automatique d'Android est désactivée pour l'appli : tes réglages ne partent pas dans un cloud.
 
 ### Presque tout marche sans root
 
-Le launcher, le dock, la Ruche, Dante FX, Dante Engine, Dante IA, Gateway, les actus, SSH, Fichiers, Maison… marchent **sans root**. Le root n'ouvre que le pare-feu, le filtre DNS, XRay, le processeur, la batterie et Dante Core.
+Le bureau, le dock, la Ruche, Dante FX, Dante Engine, Dante IA, Gateway, les actus, SSH, Fichiers, Maison… marchent **sans root**. Le root n'ouvre que le pare-feu, le filtre DNS, XRay, le processeur, la batterie et Dante Core.
 
 ### Ce qui part sur Internet
 
@@ -77,13 +78,14 @@ Dante OS is not open source. Here is why, what the app does not do, and how to *
 - **No ads**, **no analytics**, **no crash reports**.
 - **No account required.**
 - It does **not** ask for location, SMS or the call log.
+- The **Scam shield** reads incoming messages through notification access, which you grant yourself: everything happens on the phone, a normal message is forgotten right away, only the messages it caught stay in its log (you clear it whenever you want).
 - **No root command without your consent.** Without root, none is ever run.
 - It does **not** modify system partitions, replaces no Android file and installs nothing into the system.
 - Android's automatic backup is disabled for the app: your settings don't go to a cloud.
 
 ### Almost everything works without root
 
-The launcher, the dock, the Hive, Dante FX, Dante Engine, Dante IA, Gateway, news, SSH, Files, Home… work **without root**. Root only opens the firewall, the DNS filter, XRay, CPU, battery and Dante Core.
+The desktop, the dock, the Hive, Dante FX, Dante Engine, Dante IA, Gateway, news, SSH, Files, Home… work **without root**. Root only opens the firewall, the DNS filter, XRay, CPU, battery and Dante Core.
 
 ### What goes to the Internet
 
